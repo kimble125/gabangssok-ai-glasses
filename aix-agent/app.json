@@ -1,0 +1,6 @@
+{
+  "name": "Gabangssok Mama",
+  "description": "Gabangssok (In Your Bag): Mama helps a parent and child pack the school bag together, one quest at a time.",
+  "pages": ["pages/index/index"],
+  "window": { "navigationBarTitleText": "Gabangssok · Mama" }
+}
