@@ -1,4 +1,4 @@
-# 가방쏙 Gabangssok — Mama, an agent like my mom
+# Gabangssok (In Your Bag) — Mama, an agent like my mom
 
 Team 05 Mama · Physical AI Hackathon Korea 2026 (Agora x Rokid) · 2026-12-06, Seoul
 Maker: Hoyeon Kim (AI Agent builder)
@@ -14,7 +14,7 @@ Maker: Hoyeon Kim (AI Agent builder)
 1. Parent looks at the paper school notice and taps: Mama reads it into a mission (pack / stays home / conditions; parent-only notes like medicine).
 2. Child lays items on the floor; parent looks and taps: Mama praises what it sees, flags a forbidden item with the notice line, and gives one quest at a time.
 3. Lens card (3 lines): Found 4/6 · Find: wet wipes · Leave: glass bottle. Nod = check again, shake = finish.
-4. All found: "다 챙겼지! You packed it all by yourself."
+4. All found: "All packed! You packed it all by yourself."
 
 ## Safety
 The child never wears the glasses. The camera looks at papers and things, not people. No photos are stored. Medicine/allergy/money notes only appear on the parent's lens.
